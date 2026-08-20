@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Provedores de Nuvem | AWS, Azure e GCP</title>
+    <meta
+      name="description"
+      content="Site explicativo sobre provedores de serviços em nuvem, incluindo AWS, Azure e GCP, modelos de serviço, regiões e principais diferenciais."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <div class="brand">
+          <span class="brand-mark">☁️</span>
+          <span>CloudCompass</span>
+        </div>
+        <nav class="main-nav" aria-label="Menu principal">
+          <a href="#introducao">Introdução</a>
+          <a href="#modelos">Modelos</a>
+          <a href="#regioes">Regiões</a>
+          <a href="#comparativo">Comparativo</a>
+          <a href="#seguranca">Segurança</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Infraestrutura digital moderna</p>
+            <h1>Provedores de serviços em nuvem</h1>
+            <p class="lead">
+              AWS, Azure e GCP oferecem infraestrutura, plataformas e serviços
+              digitais que permitem escalar aplicações, reduzir custos e acelerar
+              a inovação de empresas e desenvolvedores.
+            </p>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="#comparativo">Comparar provedores</a>
+              <a class="btn btn-secondary" href="#modelos">Ver modelos</a>
+            </div>
+          </div>
+
+          <div class="hero-panel">
+            <div class="provider-badges">
+              <span>AWS</span>
+              <span>Azure</span>
+              <span>GCP</span>
+            </div>
+            <div class="stat-grid">
+              <article>
+                <strong>33+</strong>
+                <span>Regiões AWS</span>
+              </article>
+              <article>
+                <strong>60+</strong>
+                <span>Regiões Azure</span>
+              </article>
+              <article>
+                <strong>40+</strong>
+                <span>Regiões GCP</span>
+              </article>
+            </div>
+            <div class="mini-list">
+              <div><span class="dot aws"></span> EC2 / Lambda</div>
+              <div><span class="dot azure"></span> VMs / App Service</div>
+              <div><span class="dot gcp"></span> Compute Engine / Cloud Run</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="introducao" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Introdução</p>
+            <h2>O que são provedores de serviços em nuvem?</h2>
+          </div>
+
+          <div class="intro-grid">
+            <article class="content-card">
+              <h3>Definição</h3>
+              <p>
+                Provedores de serviços em nuvem são empresas que disponibilizam
+                recursos computacionais, armazenamento, redes, banco de dados,
+                inteligência artificial e ferramentas de infraestrutura via internet.
+              </p>
+              <p>
+                Em vez de comprar servidores físicos e manter data centers próprios,
+                empresas e desenvolvedores acessam recursos sob demanda, pagando
+                por uso ou por capacidade provisionada.
+              </p>
+            </article>
+
+            <article class="content-card">
+              <h3>Importância</h3>
+              <p>
+                Esses provedores reduzem a necessidade de investimento inicial em
+                hardware, aceleram a entrega de projetos e permitem escalabilidade
+                mais rápida para atender picos de demanda.
+              </p>
+              <p>
+                Para empresas, a nuvem melhora agilidade, continuidade operacional,
+                segurança e integração com ferramentas de analytics, IA e automação.
+              </p>
+            </article>
+          </div>
+
+          <div class="providers-grid">
+            <article class="provider-card aws-card">
+              <div class="provider-icon">A</div>
+              <h3>AWS</h3>
+              <p>
+                A Amazon Web Services é o maior provedor global em maturidade,
+                variedade de serviços e adoção corporativa.
+              </p>
+            </article>
+
+            <article class="provider-card azure-card">
+              <div class="provider-icon">M</div>
+              <h3>Azure</h3>
+              <p>
+                A Microsoft Azure tem forte presença em ambientes corporativos,
+                integração com Microsoft 365, Active Directory e Windows Server.
+              </p>
+            </article>
+
+            <article class="provider-card gcp-card">
+              <div class="provider-icon">G</div>
+              <h3>GCP</h3>
+              <p>
+                O Google Cloud Platform destaca-se em dados, analítica, IA/ML e
+                arquitetura de alto desempenho com foco em inovação.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="modelos" class="section alt-bg">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Modelos de serviço</p>
+            <h2>Infraestrutura, plataforma e software prontos para uso</h2>
+          </div>
+
+          <div class="model-grid">
+            <article class="model-card">
+              <span class="model-tag">IaaS</span>
+              <h3>Infraestrutura como Serviço</h3>
+              <p>
+                O cliente aluga recursos computacionais básicos, como máquinas,
+                redes, armazenamento e balanceamento, permanecendo responsável por
+                sistema operacional, aplicações e configuração.
+              </p>
+              <ul>
+                <li>AWS: EC2, EBS, VPC</li>
+                <li>Azure: Virtual Machines, Disk Storage, VNet</li>
+                <li>GCP: Compute Engine, Persistent Disk, VPC</li>
+              </ul>
+            </article>
+
+            <article class="model-card">
+              <span class="model-tag">PaaS</span>
+              <h3>Plataforma como Serviço</h3>
+              <p>
+                O provedor gerencia infraestrutura e parte da pilha tecnológica,
+                permitindo que a equipe foque no desenvolvimento da aplicação e no
+                código de negócio.
+              </p>
+              <ul>
+                <li>AWS: Elastic Beanstalk, Lambda, ECS</li>
+                <li>Azure: App Service, Azure Functions, AKS</li>
+                <li>GCP: App Engine, Cloud Run, GKE</li>
+              </ul>
+            </article>
+
+            <article class="model-card">
+              <span class="model-tag">SaaS</span>
+              <h3>Software como Serviço</h3>
+              <p>
+                O usuário acessa um software completo e pronto para uso, sem ter de
+                instalar ou manter infraestrutura, servidores ou atualizações.
+              </p>
+              <ul>
+                <li>AWS: WorkMail, Chime, QuickSight</li>
+                <li>Azure: Microsoft 365, Dynamics 365</li>
+                <li>GCP: Google Workspace, Looker, BigQuery</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="regioes" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Regiões e disponibilidade global</p>
+            <h2>Distribuição global e impacto em latência e resiliência</h2>
+          </div>
+
+          <div class="region-grid">
+            <article class="region-card">
+              <h3>AWS</h3>
+              <p>Mais de 30 regiões e centenas de data centers, com zonas de disponibilidade bem distribuídas em continentes e países.</p>
+              <ul>
+                <li>Forte presença global</li>
+                <li>Boa variedade de serviços</li>
+                <li>Excelente para empresas multinacionais</li>
+              </ul>
+            </article>
+
+            <article class="region-card">
+              <h3>Azure</h3>
+              <p>Amplamente distribuído em regiões geográficas, com foco em empresas que já usam ecossistema Microsoft e workloads corporativas.</p>
+              <ul>
+                <li>Grande cobertura internacional</li>
+                <li>Vantajoso para ambientes híbridos</li>
+                <li>Boa integração com Windows e AD</li>
+              </ul>
+            </article>
+
+            <article class="region-card">
+              <h3>GCP</h3>
+              <p>Presença global sólida com foco em performance, redes de alta velocidade e modelos de dados escaláveis.</p>
+              <ul>
+                <li>Boa performance para aplicações globais</li>
+                <li>Forte em dados e IA</li>
+                <li>Alta experiência em Kubernetes e analytics</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="insight-box">
+            <h3>Por que isso importa?</h3>
+            <p>
+              A distribuição geográfica reduz latência, melhora tempo de resposta para
+              usuários finais e aumenta a resiliência. Regiões separadas ajudam a
+              manter serviços disponíveis mesmo em caso de falhas locais, enquanto
+              zonas de disponibilidade permitem redundância e recuperação mais rápida.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="comparativo" class="section alt-bg">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Principais serviços e diferenciais</p>
+            <h2>Comparativo por categoria</h2>
+          </div>
+
+          <div class="tabs" aria-label="Abas de comparação">
+            <button class="tab-btn active" data-tab="computacao">Computação</button>
+            <button class="tab-btn" data-tab="armazenamento">Armazenamento</button>
+            <button class="tab-btn" data-tab="banco">Banco de Dados</button>
+            <button class="tab-btn" data-tab="ia">IA e ML</button>
+          </div>
+
+          <div class="tab-content active" id="computacao">
+            <div class="compare-grid">
+              <article class="compare-card aws-card">
+                <h3>AWS</h3>
+                <p><strong>EC2</strong>: máquinas virtuais altamente flexíveis, com grande variedade de tipos e integrações.</p>
+              </article>
+              <article class="compare-card azure-card">
+                <h3>Azure</h3>
+                <p><strong>Virtual Machines</strong>: excelente para ambientes híbridos e integração com licenciamento Microsoft.</p>
+              </article>
+              <article class="compare-card gcp-card">
+                <h3>GCP</h3>
+                <p><strong>Compute Engine</strong>: foco em desempenho, virtualização moderna e compatibilidade com Kubernetes.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-content" id="armazenamento">
+            <div class="compare-grid">
+              <article class="compare-card aws-card">
+                <h3>AWS</h3>
+                <p><strong>S3</strong>: armazenamento de objetos extremamente popular, escalável e robusto para dados, backup e arquivos.</p>
+              </article>
+              <article class="compare-card azure-card">
+                <h3>Azure</h3>
+                <p><strong>Blob Storage</strong>: solução robusta para arquivos, backups, logs e conteúdo multimídia.</p>
+              </article>
+              <article class="compare-card gcp-card">
+                <h3>GCP</h3>
+                <p><strong>Cloud Storage</strong>: armazenagem de objetos com boa integração com BigQuery, Dataflow e pipelines de dados.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-content" id="banco">
+            <div class="compare-grid">
+              <article class="compare-card aws-card">
+                <h3>AWS</h3>
+                <p><strong>RDS</strong> e <strong>DynamoDB</strong>: opções para bancos relacionais e NoSQL, com alta disponibilidade e elasticidade.</p>
+              </article>
+              <article class="compare-card azure-card">
+                <h3>Azure</h3>
+                <p><strong>Cosmos DB</strong>: banco multimodelo global, muito forte em latência baixa e distribuição internacional.</p>
+              </article>
+              <article class="compare-card gcp-card">
+                <h3>GCP</h3>
+                <p><strong>Firestore</strong> e <strong>Cloud SQL</strong>: soluções modernas para aplicações web, móveis e bases relacionais.</p>
+              </article>
+            </div>
+          </div>
+
+          <div class="tab-content" id="ia">
+            <div class="compare-grid">
+              <article class="compare-card aws-card">
+                <h3>AWS</h3>
+                <p><strong>Amazon SageMaker</strong>: plataforma completa para treinar, ajustar e implantar modelos de IA e ML em escala.</p>
+              </article>
+              <article class="compare-card azure-card">
+                <h3>Azure</h3>
+                <p><strong>Azure AI</strong>: conjunto de serviços para visão computacional, processamento de linguagem e modelos genAI.</p>
+              </article>
+              <article class="compare-card gcp-card">
+                <h3>GCP</h3>
+                <p><strong>Google AI</strong> e <strong>Vertex AI</strong>: forte foco em desenvolvimento de IA generativa e pipelines de ML.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="seguranca" class="section">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow">Segurança e compliance</p>
+            <h2>Certificações e medidas de proteção</h2>
+          </div>
+
+          <div class="security-grid">
+            <article class="security-card">
+              <h3>AWS</h3>
+              <ul>
+                <li>ISO 27001, SOC 1/2/3, PCI DSS, HIPAA</li>
+                <li>IAM, KMS, Shield, WAF, GuardDuty</li>
+                <li>Excelente ecossistema de governança e auditoria</li>
+              </ul>
+            </article>
+
+            <article class="security-card">
+              <h3>Azure</h3>
+              <ul>
+                <li>ISO, SOC, PCI, HIPAA, GDPR e FedRAMP para cenários regulados</li>
+                <li>Azure AD, Defender for Cloud, Key Vault, Sentinel</li>
+                <li>Forte foco em conformidade e governança híbrida</li>
+              </ul>
+            </article>
+
+            <article class="security-card">
+              <h3>GCP</h3>
+              <ul>
+                <li>ISO, SOC, PCI DSS, HIPAA, GDPR e demais padrões internacionais</li>
+                <li>Cloud Security Command Center, IAM, VPC Service Controls</li>
+                <li>Boas capacidades para workloads seguras e governadas</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="comparison-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Categoria</th>
+                  <th>AWS</th>
+                  <th>Azure</th>
+                  <th>GCP</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Foco principal</td>
+                  <td>Escala, variedade e maturidade</td>
+                  <td>Empresas, híbrido e Microsoft</td>
+                  <td>Dados, IA e performance</td>
+                </tr>
+                <tr>
+                  <td>Computação</td>
+                  <td>EC2</td>
+                  <td>Virtual Machines</td>
+                  <td>Compute Engine</td>
+                </tr>
+                <tr>
+                  <td>Armazenamento</td>
+                  <td>S3</td>
+                  <td>Blob Storage</td>
+                  <td>Cloud Storage</td>
+                </tr>
+                <tr>
+                  <td>Banco de dados</td>
+                  <td>RDS e DynamoDB</td>
+                  <td>Cosmos DB</td>
+                  <td>Cloud SQL e Firestore</td>
+                </tr>
+                <tr>
+                  <td>IA/ML</td>
+                  <td>SageMaker</td>
+                  <td>Azure AI</td>
+                  <td>Vertex AI / Google AI</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <p>feito por Samuel Santana</p>
+        <p>Comparativo de provedores de nuvem para empresas, estudantes e desenvolvedores.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
